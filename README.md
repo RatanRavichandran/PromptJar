@@ -1,6 +1,6 @@
 # Cozy Drawing Prompt Jar
 
-A browser-based drawing prompt jar that retrieves real source prompts from a committed enriched prompt dataset, then asks OpenAI to softly remix selected seeds into a cute drawable idea with traceable source prompts.
+A browser-based drawing prompt jar that retrieves real source prompts from a committed enriched prompt dataset, then uses AI to softly remix selected seeds into a drawable idea with traceable source prompts.
 
 ## Setup
 
