@@ -1,0 +1,15 @@
+.next
+node_modules
+dist
+coverage
+.vercel
+.logs
+tsconfig.tsbuildinfo
+dev-server.log
+dev-server.err
+.env
+.env*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
